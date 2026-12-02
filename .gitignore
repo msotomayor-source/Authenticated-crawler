@@ -1,0 +1,15 @@
+# Session & auth tokens
+auth_state.json
+*state*.json
+
+# Crawl reports
+crawl_report.json
+crawl_report.md
+crawl_report.csv
+
+# Python & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
