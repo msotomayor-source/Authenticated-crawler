@@ -19,7 +19,7 @@ A modern, asynchronous web crawler and broken-link auditor built with **Python**
 ### 1. Installation
 
 ```bash
-git clone https://github.com/your-username/authenticated-link-crawler.git
+git clone https://github.com/msotomayor-source/Authenticated-crawler.git
 cd authenticated-link-crawler
 
 # Create virtual environment
@@ -73,18 +73,6 @@ python3 crawler.py crawl \
 | `--check-external` | `False` | Whether to test external outbound links |
 | `--md` | `crawl_report.md` | Path to save the Markdown report |
 | `--json` | `crawl_report.json` | Path to save the raw JSON output |
-
----
-
-## 📦 Packaging as a macOS `.app`
-
-To generate a standalone macOS application:
-
-```bash
-pip install pyinstaller
-python3 build_app.py
-```
-Your application bundle will be created at `dist/AuthenticatedLinkCrawler.app`.
 
 ---
 
